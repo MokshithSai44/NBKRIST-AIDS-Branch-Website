@@ -1,0 +1,68 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Barca Colors */
+:root {
+  --barca-blue: #0b1f3a;
+  --barca-red: #a50044;
+  --light-bg: #f4f6f9;
+}
+
+/* Body */
+body {
+  background-color: var(--light-bg);
+}
+
+/* Navbar */
+.navbar {
+  background-color: var(--barca-blue);
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+}
+
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.logo {
+  background-color: var(--barca-red);
+  padding: 10px 15px;
+  font-weight: bold;
+  border-radius: 6px;
+}
+
+.title h2 {
+  font-size: 18px;
+}
+
+.title p {
+  font-size: 12px;
+  opacity: 0.8;
+}
+
+/* Nav Links */
+.nav-right {
+  display: flex;
+  gap: 25px;
+}
+
+.nav-right a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-right a:hover {
+  color: var(--barca-red);
+}
